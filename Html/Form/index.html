@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+  <head>
+    <title>HTML Form</title>
+  </head>
+  <body>
+    <h2>Registration Form</h2>
+    <!-- post method is used for confidential data -->
+    <!-- GET method is used for insensitive data -->
+    <!-- when we sent large amount of data we need to add encryption type attribute -->
+    <form action="index.php" method="post" enctype="multipart/form-data">
+      <label for="username">Full Name:</label><br />
+      <input
+        type="text"
+        id="fullname"
+        required
+        minlength="6"
+        maxlength="10"
+        placeholder="type your name"
+      /><br /><br />
+      <input type="submit" /><br /><br />
+      <input type="reset" /><br /><br />
+
+      <label>Email:</label><br />
+      <input type="email" name="email" /><br /><br />
+
+      <label>Email:</label><br />
+      <input type="submit" name="email" /><br /><br />
+
+      <label for="password">Password:</label><br/>
+      <input
+        type="password"
+        id="password"
+        required
+        minlength="6"
+        maxlength="10"
+        placeholder="type your password"
+      /><br /><br />
+
+      <label for="phone">Phone #:</label>
+      <input type="tel" id="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" /><br /><br />
+
+      <label for="bday">Birthdate: </label>
+      <input type="date" id ="bday" >
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" min="1" max="10" value="1" />
+        <br /><br />
+
+        <!--- To select any one radio button it should share same name attribute to group them -->
+      <label>Gender:</label><br />
+      <input type="radio" name="gender" /> Male
+      <input type="radio" name="gender" /> Female<br /><br />
+
+      <label>Skills:</label><br />
+      <input type="checkbox" /> HTML <input type="checkbox" /> CSS
+      <input type="checkbox" /> JavaScript<br /><br />
+
+      <label>City:</label><br />
+      <select>
+        <option>Kolkata</option>
+        <option>Delhi</option>
+        <option>Mumbai</option></select
+      ><br /><br />
+
+      <label>Message:</label><br />
+      <textarea rows="4" cols="30"></textarea><br /><br />
+
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+
+        <label for="file">Upload File:</label>
+        <input type="file" id="file" name="file" accept="image/png, image/jpeg, "/><br /><br />
+
+    </form>
+  </body>
+</html>
